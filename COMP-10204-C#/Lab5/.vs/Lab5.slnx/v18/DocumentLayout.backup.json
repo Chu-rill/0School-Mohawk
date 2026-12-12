@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Churchill\\Desktop\\Lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{206402D0-ACB7-4800-BA36-920D2BA317A8}|Lab5\\Lab5a.csproj|C:\\Users\\Churchill\\Desktop\\Lab5\\lab5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{206402D0-ACB7-4800-BA36-920D2BA317A8}|Lab5\\Lab5a.csproj|solutionrelative:lab5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749F95C6-439E-43B1-9F97-AD6CBCF02030}|Lab5b\\Lab5b.csproj|c:\\users\\churchill\\desktop\\lab5\\lab5b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749F95C6-439E-43B1-9F97-AD6CBCF02030}|Lab5b\\Lab5b.csproj|solutionrelative:lab5b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749F95C6-439E-43B1-9F97-AD6CBCF02030}|Lab5b\\Lab5b.csproj|C:\\Users\\Churchill\\Desktop\\Lab5\\lab5b\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{749F95C6-439E-43B1-9F97-AD6CBCF02030}|Lab5b\\Lab5b.csproj|solutionrelative:lab5b\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{206402D0-ACB7-4800-BA36-920D2BA317A8}|Lab5\\Lab5a.csproj|C:\\Users\\Churchill\\Desktop\\Lab5\\lab5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{206402D0-ACB7-4800-BA36-920D2BA317A8}|Lab5\\Lab5a.csproj|solutionrelative:lab5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{749F95C6-439E-43B1-9F97-AD6CBCF02030}|Lab5b\\Lab5b.csproj|C:\\Users\\Churchill\\Desktop\\Lab5\\lab5b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{749F95C6-439E-43B1-9F97-AD6CBCF02030}|Lab5b\\Lab5b.csproj|solutionrelative:lab5b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab5\\Form1.cs",
+              "ToolTip": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5\\Form1.cs",
+              "RelativeToolTip": "Lab5\\Form1.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAwEsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:14:36.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5b\\Doctor.cs",
+              "RelativeDocumentMoniker": "Lab5b\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5b\\Doctor.cs",
+              "RelativeToolTip": "Lab5b\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T14:49:23.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5b\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab5b\\Form1.cs",
+              "ToolTip": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5b\\Form1.cs",
+              "RelativeToolTip": "Lab5b\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T14:48:23.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab5\\Form1.cs",
+              "ToolTip": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5\\Form1.cs [Design]",
+              "RelativeToolTip": "Lab5\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T14:44:52.59Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5b\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab5b\\Form1.cs",
+              "ToolTip": "C:\\Users\\Churchill\\Desktop\\Lab5\\Lab5b\\Form1.cs [Design]",
+              "RelativeToolTip": "Lab5b\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:42:11.25Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
