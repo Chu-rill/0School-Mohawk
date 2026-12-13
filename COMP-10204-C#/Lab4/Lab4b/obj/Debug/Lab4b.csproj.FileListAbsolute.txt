@@ -1,0 +1,10 @@
+C:\Users\Churchill\Desktop\Lab4\Lab4b\bin\Debug\Lab4b.exe.config
+C:\Users\Churchill\Desktop\Lab4\Lab4b\bin\Debug\Lab4b.exe
+C:\Users\Churchill\Desktop\Lab4\Lab4b\bin\Debug\Lab4b.pdb
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.csproj.AssemblyReference.cache
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.Form1.resources
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.Properties.Resources.resources
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.csproj.GenerateResource.cache
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.csproj.CoreCompileInputs.cache
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.exe
+C:\Users\Churchill\Desktop\Lab4\Lab4b\obj\Debug\Lab4b.pdb

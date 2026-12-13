@@ -1,0 +1,10 @@
+C:\Users\Churchill\Desktop\Lab5\Lab5b\bin\Debug\Lab5b.exe.config
+C:\Users\Churchill\Desktop\Lab5\Lab5b\bin\Debug\Lab5b.exe
+C:\Users\Churchill\Desktop\Lab5\Lab5b\bin\Debug\Lab5b.pdb
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.csproj.AssemblyReference.cache
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.Form1.resources
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.Properties.Resources.resources
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.csproj.GenerateResource.cache
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.csproj.CoreCompileInputs.cache
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.exe
+C:\Users\Churchill\Desktop\Lab5\Lab5b\obj\Debug\Lab5b.pdb
